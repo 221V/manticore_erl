@@ -1,0 +1,9 @@
+{application, manticore,
+ [
+  {description, "Manticore Search HTTP JSON client with connections pool"},
+  {vsn, "1.0.0"},
+  {registered, []},
+  {applications, [kernel, stdlib, crypto, public_key, ssl, jsone, cowlib, pooler]},
+  {modules, []},
+  {env, []}
+ ]}.
